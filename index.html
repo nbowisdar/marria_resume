@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume | Mariia Sokhanchak</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #d4a373; /* Earthy tone for a psychologist profile */
+            --bg-color: #fcfaf9;
+            --text-color: #34495e;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 50px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            border-radius: 12px;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--accent-color);
+        }
+
+        .header-text h1 {
+            margin: 0;
+            color: var(--primary-color);
+            font-size: 2.8rem;
+            letter-spacing: -1px;
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            color: var(--accent-color);
+            margin: 5px 0 15px 0;
+            font-weight: 500;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            font-size: 0.9rem;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 1.4rem;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+            margin-top: 40px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .job-block {
+            margin-bottom: 35px;
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 10px;
+        }
+
+        .job-title {
+            font-weight: bold;
+            font-size: 1.15rem;
+            color: var(--primary-color);
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        ul {
+            padding-left: 18px;
+            margin: 10px 0;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        .skills-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        @media (max-width: 768px) {
+            header { flex-direction: column; text-align: center; }
+            .contact-grid { grid-template-columns: 1fr; }
+            .skills-container { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <img src="images/main.png" alt="Mariia Sokhanchak" class="profile-img">
+        <div class="header-text">
+            <h1>Mariia Sokhanchak</h1>
+            <p class="tagline">Psychologist by Vocation</p>
+            <div class="contact-grid">
+                <span>📍 Dnipro, Ukraine</span>
+                <span>📞 +380977615702</span>
+                <span>✈️ Telegram: @Cactyss</span>
+                <span>✉️ mariasohanchak@gmail.com</span>
+            </div>
+        </div>
+    </header>
+
+    <section>
+        <h2>Education</h2>
+        <div class="job-block">
+            <ul>
+                <li><strong>Oles Honchar University:</strong> Master of Psychology (2023–2024) & Bachelor of Psychology (2019–2023)</li>
+                <li><strong>Current:</strong> Clinical Psychologist Specialization</li>
+                <li><strong>Certifications:</strong> Problem Management Plus (PM+), Art Therapy for Crisis/PTSD, 8-Step Loss Group Program.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>Professional Experience</h2>
+        
+        <div class="job-block">
+            <div class="job-header">
+                <span class="job-title">Superhumans Center (Rehabilitation & Prosthetics)</span>
+            </div>
+            <ul>
+                <li>Neuropsychological diagnostics and psychoeducation according to international protocols.</li>
+                <li>Developing individual rehabilitation plans within multidisciplinary teams.</li>
+                <li>Preventing professional burnout among medical and support staff.</li>
+            </ul>
+            <div class="gallery">
+                <img src="images/superhuman_1.png" alt="Superhumans Session">
+                <img src="images/superhuman_2.png" alt="Superhumans Team">
+            </div>
+        </div>
+
+        <div class="job-block">
+            <div class="job-header">
+                <span class="job-title">Action Against Hunger (Practical Psychologist)</span>
+            </div>
+            <ul>
+                <li>Individual and group therapeutic sessions for children, adolescents, and adults.</li>
+                <li>Providing psychosocial support in schools, camps, and community centers.</li>
+                <li>Managing safe, confidential environments for discussing sensitive emotional issues.</li>
+            </ul>
+            <div class="gallery">
+                <img src="images/first.png" alt="Action Against Hunger 1">
+                <img src="images/second.png" alt="Action Against Hunger 2">
+            </div>
+        </div>
+
+        <div class="job-block">
+            <div class="job-header">
+                <span class="job-title">Teenergizer (Peer Consultant)</span>
+            </div>
+            <ul>
+                <li>Providing crisis counseling for youth (ages 12–25) using the "peer-to-peer" approach.</li>
+                <li>Anonymous and free psychological support for adolescents across Eastern Europe and Central Asia.</li>
+            </ul>
+        </div>
+
+        <div class="job-block">
+            <div class="job-header">
+                <span class="job-title">School Psychologist (Inclusion)</span>
+            </div>
+            <ul>
+                <li>Direct work with children with special educational needs (speech, motor, and cognitive impairments).</li>
+                <li>Creating personalized psychological correction plans.</li>
+            </ul>
+            <div class="gallery">
+                <img src="images/third.png" alt="Inclusive Education">
+                <img src="images/forth.png" alt="Inclusive Education 2">
+            </div>
+        </div>
+    </section>
+
+    <section class="skills-container">
+        <div>
+            <h2>Skills</h2>
+            <ul>
+                <li>Art therapy for children & trauma</li>
+                <li>Team leadership & accountability</li>
+                <li>Burnout prevention training</li>
+                <li>MS Office (Word, PPT, Excel)</li>
+            </ul>
+        </div>
+        <div>
+            <h2>Interests</h2>
+            <ul>
+                <li>English (B1 Level)</li>
+                <li>Art (Painting, Embroidery)</li>
+                <li>Sports (TRX, Pilates, Fitness)</li>
+            </ul>
+        </div>
+    </section>
+</div>
+
+</body>
+</html>
